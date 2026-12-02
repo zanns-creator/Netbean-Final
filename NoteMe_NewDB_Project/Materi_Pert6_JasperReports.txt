@@ -1,0 +1,26 @@
+================================================================
+MATERI PERTEMUAN 6: DEPENDENCY INJECTION & JASPERREPORTS
+================================================================
+
+1. Fungsi dari Dependency Injection (DI):
+Dependency Injection (DI) adalah pola desain (design pattern) dalam pengembangan perangkat lunak di mana objek atau dependensi yang dibutuhkan oleh suatu kelas tidak dibuat secara manual di dalam kelas tersebut (misalnya dengan kata kunci 'new'), melainkan disuntikkan (injected) dari luar oleh kontainer framework seperti Spring IoC Container.
+Fungsi utamanya meliputi:
+- Mengurangi ketergantungan kaku antar-kelas (Loose Coupling).
+- Mempermudah pengujian unit (Unit Testing) karena dependensi dapat diganti dengan objek tiruan (Mock).
+- Meningkatkan keterbacaan, pemeliharaan (maintainability), dan penggunaan kembali kode (reusability).
+
+2. Class Interface pada Dependency Injection:
+Dalam penerapan Dependency Injection, Class Interface berperan sebagai kontrak abstraksi (blueprint) yang mendefinisikan daftar metode layanan bisnis tanpa menyertakan detail implementasinya.
+Kelas pemanggil (seperti GUI Swing NoteFrame) hanya bergantung pada Interface (contoh: NoteService dan ReportService), bukan pada kelas implementasi konkretnya (NoteServiceImpl dan ReportServiceImpl). Hal ini memungkinkan implementasi di balik layar diubah atau diganti kapan saja melalui konfigurasi Spring (applicationContext.xml) tanpa mengubah kode pada kelas pemanggil.
+
+3. Pengertian dari JasperReports:
+JasperReports adalah pustaka (library) pelaporan (reporting engine) open-source berbasis Java yang paling populer untuk menghasilkan laporan dinamis dalam berbagai format dokumen (seperti PDF, HTML, XLS/Excel, CSV, XML, dan RTF) yang bersumber dari database relasional (JDBC), koleksi objek Java (JavaBeans), maupun file XML/JSON.
+
+4. Fitur-fitur pada JasperReports:
+- Mendukung beragam sumber data (JDBC, Hibernate/HQL, JavaBeans Collection, XML, CSV, JSON).
+- Ekspor ke banyak format file (PDF, Excel, Word, HTML, CSV, RTF, dan tampilan pratinjau langsung via JasperViewer).
+- Desain tata letak laporan berbasis XML (.jrxml) yang fleksibel dengan dukungan sub-report, grafik (charts), barcode, dan crosstab.
+- Mendukung parameter dinamis ($P{}), field data ($F{}), serta variabel kalkulasi ($V{}) seperti penjumlahan, rata-rata, dan penomoran halaman otomatis.
+
+5. Pengertian dari Library iReport:
+iReport (iReport Designer) adalah aplikasi perancang laporan visual (GUI designer) open-source yang digunakan untuk membuat dan mendesain template laporan JasperReports secara drag-and-drop tanpa harus menulis kode XML (.jrxml) secara manual. iReport menghasilkan file desain .jrxml yang kemudian dikompilasi menjadi file biner .jasper untuk dijalankan oleh pustaka JasperReports di dalam aplikasi Java.
